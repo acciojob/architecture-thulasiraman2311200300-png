@@ -1,16 +1,138 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
-</head>
+  <meta charset="UTF-8">
+  <title>Architecture Webpage</title>
+  <!-- Links to the external CSS file provided in your assignment environment -->
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Sets the entire webpage container width to 1100px as required */
+    .webpage-container {
+      width: 1100px;
+      margin: 0 auto;
+      background-color: #d3dfd3;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
 
+    /* Styles the top banner image container */
+    .imageContainer {
+      margin-bottom: 15px;
+    }
+
+    /* Ensures the top banner image displays cleanly */
+    .imageContainer img {
+      width: 650px;
+      height: auto;
+      display: block;
+    }
+
+    /* Styles the table borders and layout to match the preview */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      border: 1px solid #666;
+      padding: 10px;
+      vertical-align: top;
+      text-align: center;
+    }
+
+    /* Ensures images inside table cells fit within their 200px columns */
+    td img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    /* Aligns the description text neatly inside the side and middle cells */
+    .cell-text {
+      text-align: left;
+      font-size: 14px;
+    }
+
+    .objective-text {
+      text-align: justify;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+  <!-- Main wrapper enforcing the 1100px webpage width requirement -->
+  <div class="webpage-container">
+
+    <!-- Required div with class "imageContainer" holding the top architectural image -->
+    <div class="imageContainer">
+      <!-- Replace 'banner.jpg' with the actual image URL/path provided in your assignment -->
+      <img src="https://unsplash.com" alt="Architectural Sketch and Modern House">
+    </div>
+
+    <!-- Table with 2 rows and 3 columns per row -->
+    <table border="1">
+
+      <!-- Row 1 -->
+      <tr>
+        <!-- First Column: width attribute set to 200, contains an image -->
+        <td width="200">
+          <img src="https://unsplash.com" alt="Modern Staircase Architecture">
+        </td>
+
+        <!-- Middle Column: width attribute set to 600, contains text content -->
+        <td width="600">
+          <p>
+            Unit #5 -Floor Plans<br>
+            A. Kitchen<br>
+            B. Bathroom<br>
+            C. Using "Slabs"<br>
+            D. Georgian Home<br>
+            E. Sketching Assignment #5
+          </p>
+        </td>
+
+        <!-- Last Column: width attribute set to 200, contains an image -->
+        <td width="200">
+          <img src="https://unsplash.com" alt="Spiral Architectural Design">
+        </td>
+      </tr>
+
+      <!-- Row 2 -->
+      <tr>
+        <!-- First Column: width attribute set to 200, contains an image and caption -->
+        <td width="200">
+          <img src="https://unsplash.com" alt="Spiral Architectural Design">
+          <div class="cell-text">
+            <strong>HousePlans.com</strong> The largest source for quality affordable ready-made house plans. A great place to surf for space planning ideas<br>
+            <a href="#">learn more</a>
+          </div>
+        </td>
+
+        <!-- Middle Column: width attribute set to 600, contains Objective text content -->
+        <td width="600">
+          <h3>Objective</h3>
+          <p class="objective-text">
+            Discuss factors that are important in the design of bedrooms. Plan the size and location of closets for a typical residence. Plan a furniture arrangement for a room. Implement important design considerations for bathrooms. Plan a bathroom that follows solid design principles. Plan the service area of a home by applying good design principles. Design a functional kitchen to meet a family's needs Select kitchen appliances that are appropriate for a design. Plan an efficient clothes care center. Describe appropriate dimensions for garage space. Identify the rooms and areas that comprise the living area Apply design principles to planning a living room Integrate the furniture in a living room plan Analyze a dining room using good design principles. Design a functional entry and foyer.
+          </p>
+        </td>
+
+        <!-- Last Column: width attribute set to 200, contains an image and caption -->
+        <td width="200">
+          <img src="https://unsplash.com" alt="Spiral Architectural Design">
+          <div class="cell-text">
+            <strong>Green Floor</strong><br>
+            FreeGreen.com offers both sponsored and non-sponsored floor plans. Their goal is to provide consumers with free solutions to their green architectural needs.<br>
+            <a href="#">learn more</a>
+          </div>
+        </td>
+      </tr>
+
+    </table>
+
+  </div>
 
 </body>
-
 </html>
